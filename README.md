@@ -1,4 +1,4 @@
-# x4-mcp
+# Matrix3
 
 Canonical **MCP** (Model Context Protocol) server for the X4 fleet.
 
